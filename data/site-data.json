@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "sources": {
   "live_nav.js": "https://ankitv25.github.io/Asset-Allocation/data/live_nav.js",
   "composite_history.json": "https://ankitv25.github.io/Macro-Regime-Score/data/composite_history.json",
@@ -8,28 +8,28 @@
   "portfolio_books.json": "https://ankitv25.github.io/Asset-Allocation/data/portfolio_books.json"
  },
  "nav": {
-  "asof": "2026-11-30",
-  "days": 97,
-  "ahead": 4,
+  "asof": "2026-12-02",
+  "days": 99,
+  "ahead": 3,
   "nav": {
-   "Certain": 98.7389,
-   "Endowment": 97.6855,
-   "SAA": 97.6835,
-   "DAA": 97.5459,
-   "Alpha": 96.2404
+   "Certain": 98.4668,
+   "Endowment": 97.7646,
+   "SAA": 97.9435,
+   "DAA": 97.9487,
+   "Alpha": 97.1065
   },
   "since_launch_pct": {
-   "Certain": -1.2611,
-   "Endowment": -2.3145,
-   "SAA": -2.3165,
-   "DAA": -2.4541,
-   "Alpha": -3.7596
+   "Certain": -1.5332,
+   "Endowment": -2.2354,
+   "SAA": -2.0565,
+   "DAA": -2.0513,
+   "Alpha": -2.8935
   }
  },
  "mrs": {
   "through": "2026-10-31",
   "months": 281,
-  "composite": 0.166,
+  "composite": 0.1662,
   "regime": "Neutral",
   "months_in_regime": 45,
   "transitions": 20,
@@ -39,7 +39,7 @@
    "Slowdown": 8.2,
    "Contraction": 5.4
   },
-  "generated_at": "2026-12-02 12:34"
+  "generated_at": "2026-12-03 16:44"
  },
  "convexity": {
   "curve_asof": "2026-10-02",
