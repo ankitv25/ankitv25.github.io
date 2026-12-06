@@ -8,22 +8,22 @@
   "portfolio_books.json": "https://ankitv25.github.io/Asset-Allocation/data/portfolio_books.json"
  },
  "nav": {
-  "asof": "2026-12-03",
-  "days": 100,
-  "ahead": 0,
+  "asof": "2026-12-04",
+  "days": 101,
+  "ahead": 4,
   "nav": {
-   "Certain": 97.5226,
-   "Endowment": 96.8165,
-   "SAA": 97.3853,
-   "DAA": 97.1743,
-   "Alpha": 96.6225
+   "Certain": 98.6185,
+   "Endowment": 97.7496,
+   "SAA": 97.6319,
+   "DAA": 97.5742,
+   "Alpha": 96.2554
   },
   "since_launch_pct": {
-   "Certain": -2.4774,
-   "Endowment": -3.1835,
-   "SAA": -2.6147,
-   "DAA": -2.8257,
-   "Alpha": -3.3775
+   "Certain": -1.3815,
+   "Endowment": -2.2504,
+   "SAA": -2.3681,
+   "DAA": -2.4258,
+   "Alpha": -3.7446
   }
  },
  "mrs": {
