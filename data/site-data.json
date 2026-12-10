@@ -29,7 +29,7 @@
  "mrs": {
   "through": "2026-10-31",
   "months": 281,
-  "composite": 0.1633,
+  "composite": 0.1628,
   "regime": "Neutral",
   "months_in_regime": 45,
   "transitions": 20,
@@ -39,7 +39,7 @@
    "Slowdown": 8.2,
    "Contraction": 5.4
   },
-  "generated_at": "2026-12-09 00:53"
+  "generated_at": "2026-12-10 05:09"
  },
  "convexity": {
   "curve_asof": "2026-10-02",
