@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "sources": {
   "live_nav.js": "https://ankitv25.github.io/Asset-Allocation/data/live_nav.js",
   "composite_history.json": "https://ankitv25.github.io/Macro-Regime-Score/data/composite_history.json",
@@ -8,22 +8,22 @@
   "portfolio_books.json": "https://ankitv25.github.io/Asset-Allocation/data/portfolio_books.json"
  },
  "nav": {
-  "asof": "2026-12-14",
-  "days": 107,
-  "ahead": 4,
+  "asof": "2026-12-15",
+  "days": 108,
+  "ahead": 5,
   "nav": {
-   "Certain": 98.3315,
-   "Endowment": 96.3501,
-   "SAA": 95.8236,
-   "DAA": 95.3949,
-   "Alpha": 92.5937
+   "Certain": 98.2364,
+   "Endowment": 96.0078,
+   "SAA": 95.2893,
+   "DAA": 94.8306,
+   "Alpha": 91.7162
   },
   "since_launch_pct": {
-   "Certain": -1.6685,
-   "Endowment": -3.6499,
-   "SAA": -4.1764,
-   "DAA": -4.6051,
-   "Alpha": -7.4063
+   "Certain": -1.7636,
+   "Endowment": -3.9922,
+   "SAA": -4.7107,
+   "DAA": -5.1694,
+   "Alpha": -8.2838
   }
  },
  "mrs": {
