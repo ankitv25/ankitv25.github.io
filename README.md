@@ -5,6 +5,11 @@ foundation, experience) in the dark design language of `reference.html`. `Verma_
 linked from the masthead, hero and contact card and is deployed with the page. `old-index.html` is the
 previous light version, kept until the new one is signed off.
 
+## Earnings & statements chapter is dated, not synced
+
+`#statements` (Lululemon FY2026E forecast, 13 Dec 2026; Yum, Chipotle and Darden case, 27 Nov 2026) is
+hand-maintained coursework. It is fixed at those dates on purpose, and the sync job does not touch it.
+
 ## Figures are generated, not typed
 
 Every live number on the page — fund NAVs and returns, the NAV chart and its hover data, holdings,

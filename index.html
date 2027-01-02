@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankit Verma — Multi-Asset Portfolio Construction &amp; Asset Allocation</title>
-<meta name="description" content="Ankit Verma — Georgetown McDonough MS Finance, IIT Kanpur, 5+ years of institutional credit-risk modelling at EXL. Five multi-asset funds live since July 2026, Convexity Lab, and a macro regime model.">
+<meta name="description" content="Ankit Verma — Georgetown McDonough MS Finance, IIT Kanpur, 6+ years of institutional credit-risk modelling at EXL. Five multi-asset funds live since July 2026, Convexity Lab, and a macro regime model.">
 <meta property="og:title" content="Ankit Verma — Multi-Asset Portfolio Construction &amp; Asset Allocation">
 <meta property="og:description" content="Five live multi-asset funds, a fixed-income, derivatives and portfolio-risk workstation, and a macro regime model.">
 <meta name="theme-color" content="#050608">
@@ -347,11 +347,22 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
 .st-m,.tags{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
 .st-m span,.tags span{font-size:12px;color:var(--ink-2);background:rgba(255,255,255,.05);padding:4px 10px;border-radius:999px}
 
+/* earnings: horizontal EPS walk + case table */
+.ev.ac{color:var(--ink-2);border-color:var(--line-2);background:rgba(255,255,255,.04)}
+.walk .hb{grid-template-columns:190px minmax(0,1fr)}.walk .hb-t{background:none}
+.walk .hb-b{margin-left:var(--x);min-width:2px;border-radius:4px}.walk .hb-v{left:calc(var(--x) + var(--w) + 10px)}
+.walk .tot .hb-l{color:var(--ink);font-weight:600}.walk .key .hb-v{color:var(--gold)}
+@media(max-width:620px){.walk .hb{grid-template-columns:104px minmax(0,1fr)}.walk .hb-t{margin-right:40px}}
+.reads{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.reads li{padding:18px;border-radius:14px;background:var(--panel-2);border:1px solid var(--line);font-size:15px;line-height:1.5}
+.reads b{display:block;margin-bottom:6px}
+@media(max-width:900px){.reads{grid-template-columns:1fr}}
+
 /* research tiles */
 .tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .tile{grid-column:span 2;padding:28px 26px;border-radius:var(--r-sm);background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
-.tile.w3{grid-column:span 3}
-@media(max-width:980px){.tiles{grid-template-columns:1fr 1fr}.tile,.tile.w3{grid-column:span 1}}@media(max-width:620px){.tiles{grid-template-columns:1fr}}
+.tile.w3{grid-column:span 3}.tile.w6{grid-column:1/-1}
+@media(max-width:980px){.tiles{grid-template-columns:1fr 1fr}.tile,.tile.w3{grid-column:span 1}.tile.m2{grid-column:1/-1}}@media(max-width:620px){.tiles{grid-template-columns:1fr}}
 .tile-k{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
 .tile h3{font-family:var(--display);font-size:22px;font-weight:700;letter-spacing:-.025em;color:var(--ink);margin:0 0 10px}
 .tile p{margin:0;font-size:15px;line-height:1.55;flex:1}
@@ -432,13 +443,13 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
     <a class="brand" href="#top">Ankit Verma<i>.</i></a>
     <nav class="gl-links" aria-label="Sections">
       <a href="#experience">Experience</a><a href="#education">Education</a><a href="#funds">Funds</a><a href="#lab">Convexity Lab</a>
-      <a href="#regime">MRS</a><a href="#dynamic">DAA</a><a href="#infra">Research</a><a href="#contact">Contact</a>
+      <a href="#regime">MRS</a><a href="#dynamic">DAA</a><a href="#statements">Earnings</a><a href="#infra">Research</a><a href="#contact">Contact</a>
     </nav>
     <a data-goatcounter-click="resume-pdf" class="pill" href="Verma_Ankit_Resume.pdf" target="_blank" rel="noopener">Résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></a>
     <details class="menu"><summary aria-label="Open section menu"><span></span><span></span></summary>
       <nav class="menu-panel" aria-label="Sections menu">
         <a href="#experience">Experience</a><a href="#education">Education</a><a href="#funds">Five Funds</a><a href="#lab">Convexity Lab</a>
-        <a href="#regime">Macro Regime Score</a><a href="#dynamic">Dynamic Allocation</a><a href="#infra">Research &amp; discipline</a>
+        <a href="#regime">Macro Regime Score</a><a href="#dynamic">Dynamic Allocation</a><a href="#statements">Earnings &amp; statements</a><a href="#infra">Research &amp; discipline</a>
         <a href="#contact">Contact</a><a data-goatcounter-click="resume-pdf" href="Verma_Ankit_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
       </nav></details>
   </div>
@@ -450,7 +461,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
 <section class="hero" aria-label="Introduction">
   <div class="hero-art" id="heroArt" aria-hidden="true"></div>
   <div class="wrap hero-in">
-    <p class="eyebrow rv">Georgetown MSF ’27 · 5+ years in institutional credit risk</p>
+    <p class="eyebrow rv">Georgetown MSF ’27 · 6+ years in institutional credit risk</p>
     <h1 class="rv" data-d="1">Ankit Verma</h1>
     <p class="claim rv" data-d="2">Portfolio judgment. Quant discipline.</p>
     <p class="lede rv" data-d="3">I build multi-asset portfolios — <b>five funds, live since July 2026</b> — on a regime, allocation and risk stack I wrote myself.</p>
@@ -459,9 +470,9 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
       <a data-goatcounter-click="resume-pdf" class="btn btn-s" href="Verma_Ankit_Resume.pdf" target="_blank" rel="noopener">Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></a>
     </div>
     <ul class="trust rv" data-d="3" aria-label="Education and employer">
-      <li><img class="gu" src="assets/logos/georgetown.svg" alt="Georgetown University" width="171" height="36"><span><b>McDonough School of Business</b>MS in Finance · GPA 3.95 / 4.00</span></li>
+      <li><img class="gu" src="assets/logos/georgetown.svg" alt="Georgetown University" width="171" height="36"><span><b>McDonough School of Business</b>MS in Finance · GPA 3.96 / 4.00</span></li>
       <li><img class="ik" src="assets/logos/iitk.svg" alt="" width="40" height="40"><span><b>IIT Kanpur</b>B.Tech · Materials Science &amp; Eng.</span></li>
-      <li><img class="ex" src="assets/logos/exl.svg" alt="EXL" width="54" height="20"><span><b>Senior Consultant</b>Risk Strategy &amp; Modelling</span></li>
+      <li><img class="ex" src="assets/logos/exl.svg" alt="EXL" width="54" height="20"><span><b>Senior Consultant</b>Loss Forecasting &amp; Strategy</span></li>
     </ul>
   </div>
   <div class="ribbon" role="region" aria-label="Fund NAVs at the latest close, and the latest Macro Regime Score reading">
@@ -484,15 +495,15 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
       <div class="stat rv"><span class="n" data-count>5</span><p>Multi-asset funds, <b>live since 15 Jul 2026</b></p></div>
       <div class="stat rv" data-d="1"><span class="n" data-k="nav.ahead">3 of 5</span><p>Funds <b>ahead of their reference</b> since launch</p></div>
       <div class="stat rv" data-d="2"><span class="n" data-count data-k="mrs.months">282</span><p>Months of <b>macro regimes</b> scored, since 2003</p></div>
-      <div class="stat rv" data-d="3"><span class="n">5<small>+ yrs</small></span><p><b>Institutional credit risk</b> at EXL</p></div>
-      <div class="stat rv" data-d="3"><span class="n" data-count>3.95</span><p>GPA, <b>Georgetown</b> MS in Finance</p></div>
+      <div class="stat rv" data-d="3"><span class="n">6<small>+ yrs</small></span><p><b>Institutional credit risk</b> at EXL</p></div>
+      <div class="stat rv" data-d="3"><span class="n" data-count>3.96</span><p>GPA, <b>Georgetown</b> MS in Finance</p></div>
     </div>
   </div>
 </section>
 
 <section class="row-sec" id="platform" aria-label="The platform">
   <div class="wrap">
-    <div class="row-head rv"><div><h2>The platform</h2><p>Every project, one row. Each opens its chapter below.</p></div>
+    <div class="row-head rv"><div><h2>The platform</h2><p>Every project, one row.</p></div>
       <div class="row-nav" aria-hidden="true"><button type="button" data-dir="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
         <button type="button" data-dir="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
     <div class="rail" id="rail">
@@ -501,8 +512,10 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
       <a class="poster rv" href="#regime" style="--glow:rgba(91,194,179,.18)"><div class="art"><!--gen:spark-mrs--><svg viewBox="0 0 320 96" role="img" aria-label="Macro Regime Score composite since 2003; the Contraction band is shaded."><rect x="4" y="59.1" width="312" height="30.9" class="sp-band"></rect><line x1="4" y1="59.1" x2="316" y2="59.1" class="sp-thr"></line><polyline fill="none" class="sp-line" stroke-width="1.5" stroke-linejoin="round" points="4.0,25.7 5.1,18.1 6.2,21.8 7.3,21.1 8.4,17.8 9.6,19.9 10.7,19.0 11.8,17.6 12.9,17.9 14.0,19.7 15.1,14.9 16.2,17.0 17.3,19.3 18.4,17.1 19.5,21.4 20.7,18.8 21.8,15.5 22.9,17.4 24.0,15.9 25.1,17.1 26.2,16.7 27.3,18.3 28.4,18.0 29.5,23.9 30.6,21.6 31.8,20.1 32.9,22.9 34.0,27.3 35.1,29.6 36.2,28.7 37.3,29.8 38.4,23.0 39.5,23.7 40.6,21.9 41.8,24.5 42.9,30.4 44.0,37.0 45.1,35.7 46.2,37.7 47.3,35.0 48.4,30.0 49.5,27.2 50.6,26.6 51.7,26.3 52.9,29.0 54.0,30.2 55.1,26.6 56.2,28.1 57.3,27.2 58.4,28.8 59.5,40.7 60.6,44.0 61.7,40.0 62.8,51.0 64.0,56.1 65.1,55.2 66.2,56.5 67.3,62.2 68.4,58.0 69.5,50.6 70.6,53.0 71.7,58.5 72.8,61.0 74.0,65.4 75.1,79.2 76.2,82.3 77.3,84.5 78.4,83.4 79.5,81.4 80.6,80.5 81.7,73.3 82.8,61.6 83.9,54.9 85.1,51.1 86.2,46.5 87.3,44.6 88.4,40.7 89.5,41.3 90.6,40.0 91.7,36.7 92.8,39.6 93.9,35.1 95.0,29.3 96.2,32.4 97.3,35.7 98.4,33.1 99.5,36.5 100.6,35.6 101.7,34.5 102.8,34.0 103.9,30.1 105.0,30.3 106.1,30.8 107.3,31.7 108.4,29.0 109.5,30.2 110.6,32.7 111.7,33.9 112.8,42.0 113.9,45.0 115.0,39.3 116.1,39.0 117.3,38.1 118.4,33.5 119.5,31.2 120.6,29.6 121.7,30.3 122.8,35.7 123.9,35.8 125.0,34.1 126.1,34.2 127.2,32.8 128.4,31.1 129.5,31.3 130.6,31.0 131.7,28.5 132.8,30.4 133.9,30.2 135.0,30.4 136.1,31.6 137.2,33.1 138.3,30.8 139.5,30.0 140.6,30.0 141.7,28.4 142.8,28.8 143.9,27.2 145.0,29.0 146.1,31.4 147.2,30.0 148.3,26.4 149.5,24.9 150.6,24.7 151.7,22.9 152.8,26.6 153.9,27.0 155.0,27.5 156.1,29.5 157.2,31.5 158.3,31.1 159.4,30.4 160.6,31.6 161.7,29.3 162.8,32.0 163.9,32.9 165.0,33.4 166.1,38.6 167.2,41.3 168.3,39.5 169.4,39.9 170.5,40.5 171.7,42.0 172.8,42.8 173.9,38.2 175.0,35.2 176.1,36.8 177.2,37.5 178.3,32.6 179.4,31.9 180.5,32.7 181.7,32.5 182.8,32.3 183.9,30.1 185.0,28.3 186.1,29.8 187.2,28.8 188.3,28.7 189.4,29.5 190.5,29.4 191.6,27.0 192.8,29.7 193.9,30.7 195.0,26.5 196.1,28.5 197.2,27.8 198.3,26.4 199.4,30.9 200.5,31.9 201.6,29.8 202.7,31.2 203.9,31.1 205.0,29.6 206.1,30.2 207.2,29.2 208.3,31.5 209.4,34.8 210.5,40.0 211.6,36.4 212.7,35.3 213.9,34.8 215.0,32.6 216.1,34.4 217.2,34.2 218.3,30.9 219.4,34.7 220.5,33.8 221.6,33.0 222.7,33.4 223.8,31.2 225.0,32.7 226.1,37.2 227.2,70.4 228.3,73.4 229.4,67.5 230.5,62.3 231.6,44.4 232.7,34.6 233.8,34.7 234.9,37.0 236.1,39.9 237.2,39.7 238.3,36.8 239.4,37.3 240.5,25.5 241.6,23.3 242.7,27.5 243.8,29.9 244.9,30.3 246.0,33.6 247.2,35.0 248.3,32.0 249.4,33.2 250.5,35.2 251.6,38.6 252.7,43.0 253.8,48.1 254.9,44.3 256.0,46.4 257.2,48.8 258.3,46.3 259.4,44.9 260.5,47.7 261.6,50.6 262.7,47.7 263.8,44.6 264.9,41.2 266.0,40.6 267.1,43.6 268.3,40.7 269.4,43.7 270.5,40.0 271.6,36.2 272.7,36.0 273.8,33.5 274.9,33.7 276.0,31.8 277.1,29.5 278.2,30.2 279.4,32.4 280.5,30.6 281.6,31.6 282.7,29.0 283.8,31.4 284.9,31.1 286.0,34.9 287.1,32.4 288.2,32.7 289.4,34.3 290.5,32.9 291.6,31.7 292.7,32.9 293.8,34.9 294.9,38.9 296.0,36.3 297.1,34.4 298.2,31.7 299.3,32.9 300.5,32.0 301.6,30.7 302.7,32.6 303.8,32.6 304.9,31.2 306.0,33.2 307.1,38.1 308.2,34.7 309.3,33.8 310.4,32.8 311.6,31.2 312.7,32.3 313.8,31.6 314.9,33.6 316.0,38.3"></polyline><circle cx="316" cy="38.3" r="3" class="sp-dot"></circle></svg><!--/gen:spark-mrs--></div><div class="body"><span class="ev live">Live</span><h3>Macro Regime Score</h3><p>Thirteen indicators, five pillars, scored monthly since 2003. Flagged the GFC nine months before the NBER.</p><span class="go">The regime record</span></div></a>
       <a class="poster rv" href="#dynamic" style="--glow:rgba(212,176,114,.16)"><div class="art"><div class="big"><span data-k="daa.sharpe">0.65 → 0.72</span><small>Sharpe, SAA → DAA · <span data-k="bt.span">1997–2026</span></small></div></div><div class="body"><span class="ev bt">Backtest</span><h3>Dynamic Allocation</h3><p>Five engines inside a tilt corridor turn the macro call into bounded exposure changes.</p><span class="go">How it is bounded</span></div></a>
       <a class="poster rv" href="#dynamic" style="--glow:rgba(157,179,224,.18)"><div class="art"><div class="big"><span data-k="mc.paths">4,000</span><small>block-bootstrap paths · ten years</small></div></div><div class="body"><span class="ev sim">Simulation</span><h3>Ten years forward</h3><p>DAA against SAA and 60/40 across a decade of resampled history.</p><span class="go">The forward view</span></div></a>
+      <a class="poster rv" href="#statements" style="--glow:rgba(212,176,114,.18)"><div class="art"><div class="big">$9.63<small>Lululemon FY2026E EPS · $8.58 without one-offs</small></div></div><div class="body"><span class="ev ac">Dec 2026</span><h3>Earnings &amp; statements</h3><p>A Lululemon earnings forecast and a Yum, Chipotle and Darden case, both built up from the filings.</p><span class="go">Behind the headline EPS</span></div></a>
+      <a data-goatcounter-click="market-observatory-poster" class="poster rv" href="https://ankitv25.github.io/Market-Observatory/" style="--glow:rgba(91,194,179,.16)"><div class="art"><div class="big">60+<small>market instruments in each edition</small></div></div><div class="body"><span class="ev live">Live</span><h3>Market Observatory</h3><p>A cross-asset market dashboard with dated editions, sourced observations and a public refresh ledger.</p><span class="go">Open the dashboard</span></div></a>
       <a class="poster rv" href="#infra" style="--glow:rgba(232,128,111,.16)"><div class="art"><div class="big">×5<small>failures kept on the record</small></div></div><div class="body"><h3>Research &amp; discipline</h3><p>Universe, governance and equity research — and every result that did not work, published.</p><span class="go">What failed, and why</span></div></a>
-      <a class="poster rv" href="#experience" style="--glow:rgba(212,176,114,.16)"><div class="art"><div class="big">5+ yrs<small>institutional credit risk</small></div></div><div class="body"><h3>Bank risk → portfolio risk</h3><p>PD, loss forecasting, stress testing and CCAR · CECL · IFRS-9 validation for three of the largest US banks and card issuers.</p><span class="go">The background</span></div></a>
+      <a class="poster rv" href="#experience" style="--glow:rgba(212,176,114,.16)"><div class="art"><div class="big">6+ yrs<small>institutional credit risk</small></div></div><div class="body"><h3>Bank risk → portfolio risk</h3><p>PD, loss forecasting, stress testing and CCAR · CECL · IFRS-9 validation for three of the largest US banks and card issuers.</p><span class="go">The background</span></div></a>
     </div>
   </div>
 </section>
@@ -511,7 +524,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
   <div class="wrap exp">
     <div class="exp-side rv">
       <p class="eyebrow">Background</p>
-      <h2>Five-plus years inside bank risk.</h2>
+      <h2>Six-plus years inside bank risk.</h2>
       <p>Building and validating credit-risk models for three of the largest US banks and card issuers set the standard the
          investment work is held to: every assumption traced to a source, every model validated out of sample, and
          portfolios sized around the bad state rather than the base case.</p>
@@ -520,7 +533,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
     <div>
       <article class="card role rv">
       <div class="role-side"><img src="assets/logos/exl.svg" alt="EXL" width="64" height="24"><div class="when">Nov 2020 — Present<br>New York, NY</div></div>
-      <div><h3>Senior Consultant, Risk Strategy &amp; Modelling</h3>
+      <div><h3>Senior Consultant, Loss Forecasting, Analytics, Strategy &amp; Modelling</h3>
         <div class="org">EXL · risk strategy and modelling for three of the largest US banks and card issuers</div>
         <ul>
           <li>Led and managed the validation of loss-forecasting models for CCAR, CECL and IFRS-9 regulatory submissions</li>
@@ -578,7 +591,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
         <dl class="spec">
           <div><dt>Degree</dt><dd>Master of Science in Finance</dd></div>
           <div><dt>Class</dt><dd>2027</dd></div>
-          <div class="hi"><dt>GPA</dt><dd class="gpa">3.95<small>/ 4.00</small></dd></div>
+          <div class="hi"><dt>GPA</dt><dd class="gpa">3.96<small>/ 4.00</small></dd></div>
         </dl>
       </article>
       <article class="card rv" data-d="1">
@@ -996,7 +1009,72 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
   </div>
 </section>
 
-<section class="chapter" id="infra" style="--spot:rgba(232,128,111,.06)">
+<section class="chapter" id="statements" style="--spot:rgba(212,176,114,.07)">
+  <div class="wrap">
+    <div class="ch-head rv"><span class="ev ac">Academic research · Nov–Dec 2026</span><h2>Earnings &amp; statements. <em>Behind the headline EPS.</em></h2><p class="sub">Two Georgetown MSF projects that start from the filings, take out what will not repeat, and finish with a forecast that can be checked against the next report.</p></div>
+
+    <article class="card rv">
+      <div class="card-head"><div><div class="k">Earnings forecast · Lululemon (LULU) · 13 Dec 2026</div><h3>Tariff refunds flatter a shrinking core</h3></div></div>
+      <p class="dek">The FY2026 estimate of $9.63 a share beats the company’s guidance and sits in line with the street. But $1.05 of it
+         is one-off, mostly tariff refunds. Without that, EPS is $8.58, about 41% below the FY2024 peak of $14.43.</p>
+      <div class="kpis in-card">
+        <div class="kpi"><div class="v">$9.63</div><div class="k">FY2026E EPS, base case</div></div>
+        <div class="kpi"><div class="v">+1.7%</div><div class="k">vs the $9.47 guidance midpoint</div></div>
+        <div class="kpi"><div class="v">−0.5%</div><div class="k">vs the $9.68 street estimate, set before the 8 Dec release</div></div>
+        <div class="kpi"><div class="v">$8.58</div><div class="k">Clean EPS, one-offs removed</div></div>
+      </div>
+      <p class="figt mt" style="margin-top:30px">EPS walk, FY2025 to FY2026E</p>
+      <p class="figs">Dollars per diluted share. Margin is the residual of the base case.</p>
+      <ul class="hbars walk">
+          <li class="hb tot" title="FY2025 reported: $13.26 a share"><div class="hb-l">FY2025 reported</div><div class="hb-t" style="--x:0.00%;--w:85.55%;"><div class="hb-b" style="--c:var(--cn)"></div><span class="hb-v num">$13.26</span></div></li>
+          <li class="hb" title="One-offs removed: −$0.09 a share"><div class="hb-l">One-offs removed</div><div class="hb-t" style="--x:84.97%;--w:0.58%;"><div class="hb-b" style="--c:var(--dn)"></div><span class="hb-v num">−$0.09</span></div></li>
+          <li class="hb tot" title="FY2025 clean: $13.17 a share"><div class="hb-l">FY2025 clean</div><div class="hb-t" style="--x:0.00%;--w:84.97%;"><div class="hb-b" style="--c:var(--cn)"></div><span class="hb-v num">$13.17</span></div></li>
+          <li class="hb" title="Revenue volume: −$1.10 a share"><div class="hb-l">Revenue volume</div><div class="hb-t" style="--x:77.87%;--w:7.10%;"><div class="hb-b" style="--c:var(--dn)"></div><span class="hb-v num">−$1.10</span></div></li>
+          <li class="hb" title="Margin deleverage: −$4.07 a share"><div class="hb-l">Margin deleverage</div><div class="hb-t" style="--x:51.61%;--w:26.26%;"><div class="hb-b" style="--c:var(--dn)"></div><span class="hb-v num">−$4.07</span></div></li>
+          <li class="hb" title="Tax rate: −$0.11 a share"><div class="hb-l">Tax rate</div><div class="hb-t" style="--x:50.90%;--w:0.71%;"><div class="hb-b" style="--c:var(--dn)"></div><span class="hb-v num">−$0.11</span></div></li>
+          <li class="hb" title="Fewer shares (buybacks): +$0.50 a share"><div class="hb-l">Fewer shares (buybacks)</div><div class="hb-t" style="--x:50.90%;--w:3.23%;"><div class="hb-b" style="--c:var(--up)"></div><span class="hb-v num">+$0.50</span></div></li>
+          <li class="hb" title="FX, net of tariffs: +$0.19 a share"><div class="hb-l">FX, net of tariffs</div><div class="hb-t" style="--x:54.13%;--w:1.23%;"><div class="hb-b" style="--c:var(--up)"></div><span class="hb-v num">+$0.19</span></div></li>
+          <li class="hb tot key" title="FY2026E clean: $8.58 a share"><div class="hb-l">FY2026E clean</div><div class="hb-t" style="--x:0.00%;--w:55.35%;"><div class="hb-b" style="--c:var(--gold)"></div><span class="hb-v num">$8.58</span></div></li>
+          <li class="hb" title="One-offs, mostly refunds: +$1.05 a share"><div class="hb-l">One-offs, mostly refunds</div><div class="hb-t" style="--x:55.35%;--w:6.77%;"><div class="hb-b" style="--c:var(--up)"></div><span class="hb-v num">+$1.05</span></div></li>
+          <li class="hb tot key" title="FY2026E reported: $9.63 a share"><div class="hb-l">FY2026E reported</div><div class="hb-t" style="--x:0.00%;--w:62.13%;"><div class="hb-b" style="--c:var(--gold)"></div><span class="hb-v num">$9.63</span></div></li>
+      </ul>
+      <ul class="reads">
+        <li><b>It is the business cycle</b>Lower margins take $4.07 a share. Americas revenue is down 9% over nine months while overheads rise to 40.3% of sales.</li>
+        <li><b>The earnings are real</b>Operating cash flow covered net income in every full year from FY2021 to FY2025.</li>
+        <li><b>The cash use is the concern</b>Buybacks of $978M in nine months are 4.6 times adjusted free cash flow.</li>
+      </ul>
+      <details class="more" style="margin-top:22px"><summary>Scenarios</summary>
+        <div class="tbl-wrap"><table><thead><tr><th>Case</th><th>Weight</th><th>Q4 EPS</th><th>FY2026E EPS</th><th>vs guidance</th><th>vs street</th></tr></thead><tbody>
+          <tr><td>Bear</td><td class="num">25%</td><td class="num">$2.61</td><td class="num">$8.95</td><td class="num dn">−5.5%</td><td class="num dn">−7.6%</td></tr>
+          <tr><td>Base</td><td class="num">50%</td><td class="num">$3.29</td><td class="num">$9.63</td><td class="num up">+1.7%</td><td class="num dn">−0.5%</td></tr>
+          <tr><td>Bull</td><td class="num">25%</td><td class="num">$3.48</td><td class="num">$9.82</td><td class="num up">+3.7%</td><td class="num up">+1.4%</td></tr>
+          <tr><td>Weighted</td><td class="num">—</td><td class="num">$3.17</td><td class="num">$9.51</td><td class="num up">+0.4%</td><td class="num dn">−1.8%</td></tr>
+        </tbody></table></div>
+        <p class="s">Nine months are actual ($6.34); only Q4 is forecast. The bear case assumes holiday markdowns on excess stock.</p></details>
+      <p class="figcap">Group project, team of five. My section: cash flow, sizing the red flags in EPS, the EPS walk and the forecast call.</p>
+    </article>
+
+    <article class="card mt rv">
+      <div class="card-head"><div><div class="k">Three-company case · restaurants · 27 Nov 2026</div><h3>Three restaurant models, one consumer squeeze</h3></div></div>
+      <p class="dek">Yum franchises, Chipotle runs its own restaurants, and Darden runs full-service brands. Each was normalised from its 10-K, screened for
+         earnings quality and valued with a ten-year DCF. Darden looked likeliest to miss consensus.</p>
+      <div class="tbl-wrap"><table><thead><tr><th>Company</th><th>Last EPS</th><th>Next-year EPS</th><th>Consensus</th><th>Gap</th><th>DCF value</th><th>Price</th><th>DCF vs price</th></tr></thead><tbody>
+        <tr><td>Yum! Brands</td><td class="num">$5.55</td><td class="num">$6.24</td><td class="num">$6.39</td><td class="num dn">−2.3%</td><td class="num">$148</td><td class="num">$167</td><td class="num dn">−11%</td></tr>
+        <tr><td>Chipotle</td><td class="num">$1.14</td><td class="num">$1.18</td><td class="num">$1.09</td><td class="num up">+8.3%</td><td class="num">$20.88</td><td class="num">$37.32</td><td class="num dn">−44%</td></tr>
+        <tr><td>Darden</td><td class="num">$10.44</td><td class="num">$10.63</td><td class="num">$11.27</td><td class="num dn">−5.7%</td><td class="num">$203</td><td class="num">$243</td><td class="num dn">−17%</td></tr>
+      </tbody></table></div>
+      <ul class="reads">
+        <li><b>Yum: payouts outrun cash</b>Dividends, buybacks and restaurant purchases came to 130% of free cash flow, with special items in all three years.</li>
+        <li><b>Chipotle: traffic, not EPS</b>Transactions fell 2.9%. EPS still grew because buybacks reduced the share count.</li>
+        <li><b>Darden: a tough comparison</b>FY2026 had a 53rd week, and about $1.40 of EPS rests on the tip tax credit.</li>
+      </ul>
+      <p class="figcap">Individual project. Last EPS is FY2025 for Yum and Chipotle, FY2026 for Darden. Prices and consensus as of 27 Nov 2026, not updated since.</p>
+    </article>
+    <p class="note rv">Coursework, dated as shown. Not investment advice.</p>
+  </div>
+</section>
+
+<section class="chapter alt" id="infra" style="--spot:rgba(232,128,111,.06)">
   <div class="wrap">
     <div class="ch-head rv"><h2>Research &amp; discipline. <em>Including what failed.</em></h2><p class="sub">The universe, estimation and governance the funds are built from, the research programmes that run alongside them — and the record of what did not work.</p></div>
     <div class="tiles">
@@ -1008,7 +1086,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
         <p>A structural-growth framework across three methodology versions — theme rankings, scorecards,
            shadow sleeves and an integration utility grid, with GICS-baseline incrementality testing.</p>
         <div class="tags"><span>Theme scoring</span><span>GICS baseline</span><span>Incrementality</span></div></div>
-      <div class="tile rv" data-d="2"><div class="tile-k">Governance</div><h3>Investment Policy Statement v1</h3>
+      <div class="tile m2 rv" data-d="2"><div class="tile-k">Governance</div><h3>Investment Policy Statement v1</h3>
         <p>A signable IPS formalizing the objective, the spending rule, the corridor and the review calendar
            — with capital market assumptions validated against 13 institutional houses.</p>
         <div class="tags"><span>IPS v1</span><span>CMA validation</span><span>13 houses</span></div></div>
@@ -1016,8 +1094,12 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
         <p>A driver-based DCF framework across defence &amp; aerospace, technology and energy — sourced evidence to
            scored sector drivers to a 10-year unlevered DCF, three valuation lanes. A peer workstream, not a
            layer beneath the funds.</p>
-        <a data-goatcounter-click="equity-research-repo" class="lk" href="https://github.com/ankitv25/Equity-valuation-workflow">Methodology →</a></div>
-      <div class="tile w3 rv" data-d="1"><div class="tile-k">Discipline · revisions kept on record</div><h3>The failure record</h3>
+        <div class="links"><a data-goatcounter-click="equity-research-live" class="lk lk-live" href="https://ankitv25.github.io/Asset-Allocation/research.html">Live research page</a><a data-goatcounter-click="equity-research-repo" class="lk" href="https://github.com/ankitv25/Equity-valuation-workflow">Methodology →</a></div></div>
+      <div class="tile w3 rv" data-d="1"><div class="tile-k">Daily market read</div><h3>Market Observatory</h3>
+        <p>A cross-asset dashboard covering equities, sectors, styles, rates and commodities. Every observation carries its own
+           date and source, each edition is archived, and the refresh ledger is public.</p>
+        <div class="links"><a data-goatcounter-click="market-observatory" class="lk lk-live" href="https://ankitv25.github.io/Market-Observatory/">Live dashboard</a><a data-goatcounter-click="market-observatory-repo" class="lk" href="https://github.com/ankitv25/Market-Observatory">Code →</a></div></div>
+      <div class="tile w6 rv"><div class="tile-k">Discipline · revisions kept on record</div><h3>The failure record</h3>
         <ul class="fails">
           <li>v3.5 non-convergence</li>
           <li>The 39%-gold greedy trap</li>
@@ -1044,7 +1126,7 @@ details.more .s{font-size:14px;color:var(--ink-4);margin:12px 0 18px}
     <a data-goatcounter-click="email" class="mail rv" data-d="3" href="mailto:ankitv0125@gmail.com">ankitv0125@gmail.com</a>
   </div>
   <div class="foot-note">
-    <span>© 2026 Ankit Verma · New York, NY</span>
+    <span>© 2027 Ankit Verma · New York, NY</span>
     <span>Figures synced daily from the live dashboards · latest <span data-k="site.asof">31 Dec 2026</span> · Independent research, not investment advice.</span>
   </div>
 </section>
